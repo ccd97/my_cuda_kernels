@@ -3,7 +3,7 @@ name: Trigger site rebuild
 on:
   push:
     branches:
-      - mainline
+      - main
     paths:
       - "leetgpu/**"
   workflow_dispatch:
