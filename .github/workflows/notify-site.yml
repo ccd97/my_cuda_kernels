@@ -1,0 +1,16 @@
+name: Trigger site rebuild
+
+on:
+  push:
+    branches:
+      - mainline
+    paths:
+      - "leetgpu/**"
+  workflow_dispatch:
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Cloudflare rebuild
+        run: curl -fsS -X POST "${{ secrets.CF_DEPLOY_HOOK_URL }}"

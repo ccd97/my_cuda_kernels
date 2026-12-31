@@ -1,0 +1,15 @@
+tmp
+temp
+
+# Build artifacts / executables
+*.out
+*.o
+*.so
+*.cubin
+*.ptx
+
+# Hide all hidden files except required config
+.*
+!/.gitignore
+!/.github/
+!/.github/**
